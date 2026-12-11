@@ -204,7 +204,8 @@ $("#grid").onclick=async e=>{
   const d=e.target.closest("[data-del]");
   if(d){if(!confirm("Delete this report?"))return;
     const {error}=await sb.rpc("delete_item",{p_item:d.dataset.del});
-    toast(error?error.message:"Report deleted");loadItems();return};
+    toast(error?error.message:"Report deleted");loadItems();return} 
+};
 
 
 function openClaim(id){
